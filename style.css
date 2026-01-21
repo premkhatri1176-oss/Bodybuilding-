@@ -1,0 +1,256 @@
+* {
+    margin: 0vh;
+    padding: 0vh;
+}
+
+header {
+    height: 10vh;
+    width: 100vw;
+    background-color: #0E0E12;
+    display: flex;
+    padding-left: 6vh;
+
+}
+
+header img {
+    height: 10vh;
+    width: 10vh;
+}
+
+nav {
+    margin-left: 100vh;
+    margin-right: 6vh;
+    display: flex;
+    align-items: center;
+    gap: 7vh;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(230, 10, 10);
+    font-size: 3vh;
+}
+
+nav a:hover {
+    color: rgb(11, 140, 245);
+    transition: 0.6s;
+}
+
+body {
+    background-color: #1C1C21;
+}
+
+section img {
+    height: 70vh;
+    width: 103vw;
+}
+
+section h2 {
+    font-size: 9vh;
+    color: white;
+    text-align: center;
+    font-family: 'montserrat', inter, capitalized;
+    margin-top: -60vh;
+
+}
+
+section h1 {
+    color: rgb(251, 255, 0);
+    font-size: 9vh;
+    text-align: center;
+    font-family: 'montserrat', inter, capitalized;
+    font-weight: 900vh;
+    margin-top: 2vh;
+    font-style: dashed;
+    text-shadow: #ffe600 1vh 1vh 2vh;
+}
+
+section h4 {
+    color: rgb(255, 255, 255);
+    font-size: 3vh;
+    text-align: center;
+    font-family: 'bold italic', inter, capitalized;
+    font-weight: 100vh;
+    text-shadow: #e09e0e 0vh 0vh 1vh;
+    margin-top: 1vh;
+    margin-left: 10vh;
+    font-style: bold italic;
+    padding: 5vh;
+
+}
+
+section a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 4vh;
+    font-family: 'montserrat', inter, capitalized;
+    font-weight: 900vh;
+
+    border: #1b1b6d solid 0.5vh;
+    padding: 2vh 1vh;
+    background-color: rgb(31, 30, 110);
+    box-shadow: rgb(214, 252, 1) 0vh 0vh 2vh 0.5vh;
+    text-shadow: #74f50a 0vh 0vh 1vh;
+    margin: 0vh 0vh 5vh 80vh;
+
+}
+
+section a:hover {
+    background-color: rgba(245, 241, 8, 0.719);
+    box-shadow: rgb(255, 0, 0) 0vh 0vh 2vh 0.5vh;
+    transition: 0.6s;
+    border: rgb(215, 255, 36) solid 0.5vh;
+    color: rgb(255, 5, 5);
+}
+
+div img {
+    margin-top: 17vh;
+    height: 60vh;
+    width: 255vh;
+    border: #000000 solid 0.5vh;
+}
+
+div p {
+    position: absolute;
+    margin-top: -60vh;
+    margin-left: 47vh;
+    color: white;
+    font-size: 7vh;
+    align-items: center;
+    font-family: 'montserrat', inter, capitalized;
+    font-weight: 900;
+    text-shadow: #cc2020 2vh 1vh 2vh;
+}
+
+div a {
+    margin: 20vh;
+    font-size: large;
+}
+
+.section3 {
+    height: 20vh;
+    width: 10vh;
+    ;
+    margin-top: -2vh;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 10vh;
+    margin-top: -50vh;
+
+}
+
+.cards:hover {
+    color: #74f50a;
+    background-color: #161933;
+    transition: 0.6s;
+    transition: ease-in;
+}
+
+.program-card {
+    height: 50vh;
+    width: 33vh;
+    border-radius: 1vh;
+    padding: 4vh;
+    color: rgb(2, 247, 194);
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: 0 0 3vh rgba(172, 36, 36, 0.8);
+    position: relative;
+}
+
+.program-card:hover {
+    color: #c71515;
+}
+
+/* TEXT */
+.program-card h2 {
+    margin-top: 30vh;
+    font-size: 4vh;
+    font-weight: 900%;
+}
+
+.program-card p {
+    margin-top: 10vh;
+    font-size: 2vh;
+    color: #b6b4ab;
+}
+
+
+.program-card a {
+    display: inline-block;
+    margin: 1vh;
+    padding: 1.5vh 2vh;
+    font-size: 1.8vh;
+    color: white;
+    text-decoration: none;
+    border: 0.3vh solid rgb(48, 15, 238);
+    transition: 0.4s;
+}
+
+.program-card a:hover {
+    background: rgb(177, 252, 3);
+    color: black;
+}
+
+.thebulkforce {
+    background: url("assets/bulk.jpeg") center/cover;
+}
+
+.thunder {
+    background: url("assets/thundersplit.jpeg") center/cover;
+}
+
+.PHYSIQUE {
+    background: url("assets/physicalfitness.jpeg") center/cover;
+}
+
+.SPIDY {
+    background: url("assets/agility.png") center/cover;
+}
+
+article h1 {
+    text-align: center;
+    font-size: 10vh;
+    margin: -80vh;
+    color: whitesmoke;
+    text-shadow: #cc2020 2vh 1vh 2vh;
+    text-decoration: underline rgb(255, 145, 1);
+}
+
+article p {
+    margin-top: 100vh;
+    color: white;
+    font-size: 4vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 900;
+    text-align: center;
+    padding: 1vh;
+}
+
+article img {
+    height: 90vh;
+}
+
+.sec4 {
+    margin: -16vh;
+    height: 80vh;
+    width: 250vh;
+    border: 5px solid black;
+    padding: 2px;
+    margin-left: 2px;
+
+}
+
+.footer .foot {
+    text-align: center;
+    color: aliceblue;
+    padding: 150px;
+    font-size: 4vh;
+    background-color: #0f0f25;
+    text-shadow: #cc2020 2vh 1vh 2vh;
+}
